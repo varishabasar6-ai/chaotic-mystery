@@ -1,0 +1,1021 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>lolll bye 👋</title>
+
+<style>
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    overflow: hidden;
+    font-family: Arial, sans-serif;
+    color: white;
+    background: #12002f;
+}
+
+/* BACKGROUND */
+
+.background {
+    position: fixed;
+    inset: 0;
+
+    background:
+        radial-gradient(circle at 20% 20%, #ff4ecd, transparent 25%),
+        radial-gradient(circle at 80% 30%, #00eaff, transparent 25%),
+        radial-gradient(circle at 50% 90%, #7b2cff, transparent 30%),
+        #12002f;
+
+    animation: bgMove 8s infinite alternate;
+}
+
+@keyframes bgMove {
+
+    from {
+        transform: scale(1);
+        filter: hue-rotate(0deg);
+    }
+
+    to {
+        transform: scale(1.12);
+        filter: hue-rotate(35deg);
+    }
+}
+
+
+/* STARS */
+
+.stars {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+}
+
+.star {
+    position: absolute;
+    animation: twinkle 2s infinite alternate;
+}
+
+@keyframes twinkle {
+
+    from {
+        opacity: .2;
+        transform: scale(.7);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1.3);
+    }
+}
+
+
+/* CARD */
+
+.card {
+    position: relative;
+    z-index: 5;
+
+    width: min(90%, 650px);
+
+    margin: 7vh auto 0;
+
+    padding: 35px 25px;
+
+    text-align: center;
+
+    background: rgba(20, 0, 50, .65);
+
+    border: 2px solid rgba(255,255,255,.3);
+
+    border-radius: 35px;
+
+    box-shadow:
+        0 0 30px #ff3bd4,
+        inset 0 0 30px rgba(255,255,255,.08);
+
+    backdrop-filter: blur(15px);
+}
+
+
+/* MAIN TEXT */
+
+h1 {
+    margin: 5px 0;
+
+    font-size: clamp(40px, 9vw, 70px);
+
+    text-shadow:
+        0 0 10px white,
+        0 0 25px #ff38d1,
+        4px 4px #7b2cff;
+
+    animation: title 1.5s infinite alternate;
+}
+
+@keyframes title {
+
+    to {
+        transform: scale(1.04);
+    }
+}
+
+.subtitle {
+
+    margin: 15px 0 25px;
+
+    font-size: 20px;
+
+    line-height: 1.6;
+
+    text-shadow: 0 0 10px #ff5bdd;
+}
+
+
+/* ROBOT */
+
+.robot {
+
+    position: relative;
+
+    width: 170px;
+    height: 220px;
+
+    margin: 30px auto 20px;
+
+    animation: robotDance .55s infinite alternate;
+}
+
+@keyframes robotDance {
+
+    from {
+        transform: rotate(-5deg) translateY(5px);
+    }
+
+    to {
+        transform: rotate(5deg) translateY(-12px);
+    }
+}
+
+
+/* ROBOT HEAD */
+
+.robot-head {
+
+    position: absolute;
+
+    width: 125px;
+    height: 95px;
+
+    left: 23px;
+    top: 0;
+
+    background:
+        linear-gradient(145deg,#e9f5ff,#8fb9ff);
+
+    border: 6px solid #17172b;
+
+    border-radius: 28px;
+
+    box-shadow:
+        0 0 20px #00eaff;
+}
+
+
+.robot-eye {
+
+    position: absolute;
+
+    top: 27px;
+
+    width: 22px;
+    height: 22px;
+
+    background: #00f6ff;
+
+    border: 4px solid #17172b;
+
+    border-radius: 50%;
+
+    box-shadow:
+        0 0 12px #00ffff;
+}
+
+.robot-eye.left {
+    left: 22px;
+}
+
+.robot-eye.right {
+    right: 22px;
+}
+
+
+.robot-mouth {
+
+    position: absolute;
+
+    left: 37px;
+    bottom: 15px;
+
+    width: 45px;
+    height: 13px;
+
+    background: #ff4b9b;
+
+    border: 4px solid #17172b;
+
+    border-radius: 20px;
+}
+
+
+/* ANTENNA */
+
+.antenna {
+
+    position: absolute;
+
+    width: 7px;
+    height: 28px;
+
+    background: #17172b;
+
+    left: 57px;
+    top: -32px;
+}
+
+.antenna::after {
+
+    content: "✨";
+
+    position: absolute;
+
+    top: -28px;
+    left: -10px;
+
+    font-size: 25px;
+}
+
+
+/* ROBOT BODY */
+
+.robot-body {
+
+    position: absolute;
+
+    top: 91px;
+    left: 37px;
+
+    width: 100px;
+    height: 100px;
+
+    background:
+        linear-gradient(145deg,#a46bff,#6035e8);
+
+    border: 6px solid #17172b;
+
+    border-radius: 25px;
+
+    box-shadow:
+        0 0 20px #8a5cff;
+}
+
+
+.robot-panel {
+
+    width: 50px;
+    height: 35px;
+
+    margin: 25px auto;
+
+    background: #54ffe2;
+
+    border: 4px solid #17172b;
+
+    border-radius: 8px;
+
+    animation: blink 1s infinite alternate;
+}
+
+@keyframes blink {
+
+    to {
+        box-shadow: 0 0 20px #54ffe2;
+    }
+}
+
+
+/* ROBOT ARMS */
+
+.arm {
+
+    position: absolute;
+
+    width: 22px;
+    height: 75px;
+
+    top: 105px;
+
+    background: #cfe5ff;
+
+    border: 5px solid #17172b;
+
+    border-radius: 20px;
+}
+
+.arm.left {
+
+    left: 5px;
+
+    transform: rotate(35deg);
+
+    animation: leftArm .5s infinite alternate;
+}
+
+.arm.right {
+
+    right: 5px;
+
+    transform: rotate(-35deg);
+
+    animation: rightArm .5s infinite alternate;
+}
+
+@keyframes leftArm {
+
+    to {
+        transform: rotate(-45deg);
+    }
+}
+
+@keyframes rightArm {
+
+    to {
+        transform: rotate(45deg);
+    }
+}
+
+
+/* BUTTON */
+
+.party-button {
+
+    border: none;
+
+    padding: 17px 35px;
+
+    border-radius: 50px;
+
+    font-size: 19px;
+
+    font-weight: bold;
+
+    color: white;
+
+    background:
+        linear-gradient(
+            90deg,
+            #ff2ebd,
+            #7b42ff,
+            #00d9ff
+        );
+
+    background-size: 200%;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 8px 0 #35126e,
+        0 0 25px #ff35cf;
+
+    animation: buttonGlow 2s infinite alternate;
+}
+
+@keyframes buttonGlow {
+
+    to {
+        background-position: 100%;
+
+        transform: scale(1.05);
+    }
+}
+
+.party-button:active {
+
+    transform: translateY(6px);
+
+    box-shadow:
+        0 2px #35126e;
+}
+
+
+/* DANCING CARTOONS */
+
+.dancer {
+
+    position: fixed;
+
+    bottom: 15px;
+
+    z-index: 4;
+
+    font-size: 85px;
+
+    animation: dance .45s infinite alternate;
+}
+
+.dancer.one {
+    left: 5%;
+}
+
+.dancer.two {
+    right: 5%;
+
+    animation-delay: .2s;
+}
+
+@keyframes dance {
+
+    from {
+        transform:
+            rotate(-15deg)
+            translateY(0);
+    }
+
+    to {
+        transform:
+            rotate(15deg)
+            translateY(-30px);
+    }
+}
+
+
+/* PARTY POPPERS */
+
+.popper {
+
+    position: fixed;
+
+    top: 15%;
+
+    z-index: 3;
+
+    font-size: 80px;
+
+    animation:
+        popper .7s infinite alternate;
+}
+
+.popper.left {
+    left: 3%;
+}
+
+.popper.right {
+    right: 3%;
+}
+
+@keyframes popper {
+
+    from {
+        transform: rotate(-12deg);
+    }
+
+    to {
+        transform:
+            rotate(12deg)
+            scale(1.1);
+    }
+}
+
+
+/* PARTY SCREEN */
+
+#party {
+    display: none;
+}
+
+.party-title {
+
+    font-size:
+        clamp(40px, 9vw, 75px);
+
+    margin: 10px;
+
+    text-shadow:
+        0 0 15px white,
+        0 0 30px #ff27cc;
+
+    animation:
+        crazy .7s infinite alternate;
+}
+
+@keyframes crazy {
+
+    from {
+        transform:
+            rotate(-2deg)
+            scale(1);
+    }
+
+    to {
+        transform:
+            rotate(2deg)
+            scale(1.06);
+    }
+}
+
+.message {
+
+    font-size: 22px;
+
+    margin: 15px;
+}
+
+
+/* CONFETTI */
+
+.confetti {
+
+    position: fixed;
+
+    top: -30px;
+
+    width: 12px;
+    height: 22px;
+
+    z-index: 20;
+
+    pointer-events: none;
+
+    animation:
+        confettiFall linear forwards;
+}
+
+@keyframes confettiFall {
+
+    to {
+
+        transform:
+            translateY(110vh)
+            rotate(900deg);
+    }
+}
+
+
+/* MOBILE */
+
+@media(max-width:600px) {
+
+    .card {
+
+        margin-top: 4vh;
+
+        padding: 25px 15px;
+    }
+
+    .robot {
+
+        transform: scale(.85);
+
+        margin-top: 15px;
+        margin-bottom: 5px;
+    }
+
+    .dancer {
+
+        font-size: 55px;
+    }
+
+    .popper {
+
+        font-size: 50px;
+    }
+}
+
+</style>
+</head>
+
+
+<body>
+
+
+<div class="background"></div>
+
+
+<div class="stars" id="stars"></div>
+
+
+<!-- FIRST SCREEN -->
+
+<div class="card" id="main">
+
+    <div style="font-size:18px;">
+        🔐 SECRET INTERNET AREA 🔐
+    </div>
+
+
+    <h1>
+        lolll bye 👋😭
+    </h1>
+
+
+    <div class="subtitle">
+
+        Nothing to see here.
+
+        <br>
+
+        You can leave now. 💀
+
+        <br>
+
+        <small>
+            Seriously... go away 😂
+        </small>
+
+    </div>
+
+
+    <!-- ROBOT -->
+
+    <div class="robot">
+
+        <div class="robot-head">
+
+            <div class="antenna"></div>
+
+            <div class="robot-eye left"></div>
+
+            <div class="robot-eye right"></div>
+
+            <div class="robot-mouth"></div>
+
+        </div>
+
+
+        <div class="robot-body">
+
+            <div class="robot-panel"></div>
+
+        </div>
+
+
+        <div class="arm left"></div>
+
+        <div class="arm right"></div>
+
+    </div>
+
+
+    <button
+        class="party-button"
+        onclick="startParty()">
+
+        👀 Okay... one last thing
+
+    </button>
+
+
+    <p style="opacity:.6;">
+
+        Don't press it.
+
+        Seriously.
+
+        💀
+
+    </p>
+
+</div>
+
+
+
+<!-- PARTY SCREEN -->
+
+<div class="card" id="party">
+
+
+    <div class="popper left">
+        🎉
+    </div>
+
+
+    <div class="popper right">
+        🎊
+    </div>
+
+
+    <div class="party-title">
+
+        SURPRISEEEE!! 🎉
+
+    </div>
+
+
+    <div class="message">
+
+        🤖 THE ROBOT HAS TAKEN OVER 🤖
+
+        <br>
+
+        💃 PARTY TIME 🕺
+
+    </div>
+
+
+    <!-- DANCING ROBOT -->
+
+    <div class="robot">
+
+        <div class="robot-head">
+
+            <div class="antenna"></div>
+
+            <div class="robot-eye left"></div>
+
+            <div class="robot-eye right"></div>
+
+            <div class="robot-mouth"></div>
+
+        </div>
+
+
+        <div class="robot-body">
+
+            <div class="robot-panel"></div>
+
+        </div>
+
+
+        <div class="arm left"></div>
+
+        <div class="arm right"></div>
+
+    </div>
+
+
+    <h2>
+
+        🕺💃 EVERYBODY DANCE 💃🕺
+
+    </h2>
+
+
+    <button
+        class="party-button"
+        onclick="restart()">
+
+        🔄 MAKE IT WORSE
+
+    </button>
+
+
+</div>
+
+
+
+<!-- CARTOON DANCERS -->
+
+<div class="dancer one">
+    🕺
+</div>
+
+
+<div class="dancer two">
+    💃
+</div>
+
+
+
+<script>
+
+
+/* CREATE STARS */
+
+const stars =
+    document.getElementById("stars");
+
+
+for(let i = 0; i < 45; i++) {
+
+
+    const star =
+        document.createElement("div");
+
+
+    star.className =
+        "star";
+
+
+    star.innerHTML =
+        Math.random() > .5
+        ? "✨"
+        : "⭐";
+
+
+    star.style.left =
+        Math.random() * 100 + "%";
+
+
+    star.style.top =
+        Math.random() * 100 + "%";
+
+
+    star.style.fontSize =
+        (8 + Math.random() * 18) + "px";
+
+
+    star.style.animationDelay =
+        Math.random() * 2 + "s";
+
+
+    stars.appendChild(star);
+
+}
+
+
+
+/* START PARTY */
+
+function startParty() {
+
+
+    document.getElementById("main")
+        .style.display = "none";
+
+
+    document.getElementById("party")
+        .style.display = "block";
+
+
+    makeConfetti();
+
+
+    playPartySound();
+
+}
+
+
+
+/* CONFETTI */
+
+function makeConfetti() {
+
+
+    for(let i = 0; i < 180; i++) {
+
+
+        const piece =
+            document.createElement("div");
+
+
+        piece.className =
+            "confetti";
+
+
+        piece.style.left =
+            Math.random() * 100 + "vw";
+
+
+        piece.style.background =
+            `hsl(
+                ${Math.random() * 360},
+                100%,
+                60%
+            )`;
+
+
+        piece.style.animationDuration =
+            (2 + Math.random() * 4) + "s";
+
+
+        piece.style.animationDelay =
+            Math.random() * 1.5 + "s";
+
+
+        document.body.appendChild(piece);
+
+
+        setTimeout(() => {
+
+            piece.remove();
+
+        }, 6500);
+
+    }
+
+}
+
+
+
+/* ORIGINAL PARTY SOUND */
+
+function playPartySound() {
+
+
+    const AudioContext =
+        window.AudioContext ||
+        window.webkitAudioContext;
+
+
+    if(!AudioContext)
+        return;
+
+
+    const audio =
+        new AudioContext();
+
+
+    const notes = [
+
+        261.63,
+        329.63,
+        392.00,
+        523.25,
+        659.25,
+        523.25,
+        392.00,
+        659.25,
+        783.99
+
+    ];
+
+
+    notes.forEach((note,index) => {
+
+
+        const oscillator =
+            audio.createOscillator();
+
+
+        const gain =
+            audio.createGain();
+
+
+        oscillator.type =
+            "square";
+
+
+        oscillator.frequency.value =
+            note;
+
+
+        oscillator.connect(gain);
+
+
+        gain.connect(audio.destination);
+
+
+        const time =
+            audio.currentTime
+            + index * .16;
+
+
+        gain.gain.setValueAtTime(
+            .08,
+            time
+        );
+
+
+        gain.gain.exponentialRampToValueAtTime(
+            .001,
+            time + .14
+        );
+
+
+        oscillator.start(time);
+
+
+        oscillator.stop(time + .15);
+
+    });
+
+}
+
+
+
+/* RESTART */
+
+function restart() {
+
+
+    document.getElementById("party")
+        .style.display = "none";
+
+
+    document.getElementById("main")
+        .style.display = "block";
+
+}
+
+</script>
+
+
+</body>
+</html>
